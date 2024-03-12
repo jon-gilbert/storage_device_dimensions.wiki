@@ -1,4 +1,3 @@
-# Installation
 
 To use `storage_device_dimensions` libraries, save the one you want to use from this repository into your OpenSCAD library directory for your platform:
 - Linux: $HOME/.local/share/OpenSCAD/libraries/
