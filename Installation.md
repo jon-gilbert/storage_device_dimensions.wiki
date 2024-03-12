@@ -14,7 +14,7 @@ Using the `storage_device_dimensions` library requires OpenSCAD 2021.01 or later
 
 ### BOSL2
 
-You'll need the Belfry OpenSCAD Library (v.2). Authored by a number of contributors. Located at https://github.com/revarbat/BOSL2
+You'll need the Belfry OpenSCAD Library (v.2). Authored by a number of contributors. Located at https://github.com/BelfrySCAD/BOSL2
 
-To download this library, follow the instructions provided at https://github.com/revarbat/BOSL2#installation
+To download this library, follow the instructions provided at https://github.com/BelfrySCAD/BOSL2#installation
 
